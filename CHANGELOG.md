@@ -1,5 +1,10 @@
 # Changelog
 ---
+## [2.9.4] - UNRELEASED
+
+### Security
+- **RequireJS 2.3.7**: Updated the visualizer's bundled RequireJS version from 2.3.6 to 2.3.7 (fixes CVE-2024-38999)
+
 ## [2.9.3] - 2026-11-15
 
 ### Added
