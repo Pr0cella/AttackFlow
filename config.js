@@ -233,7 +233,7 @@ const CONFIG = {
 
     // Navigation behavior
     navigation: {
-        confirmOnLeave: true,    // Show confirmation dialog before leaving the page
+        confirmOnLeave: false,    // Show confirmation dialog before leaving the page
         showStixBuilder: true    // Toggle STIX Composer view in navigation
     },
 
